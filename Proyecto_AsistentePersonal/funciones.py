@@ -5,7 +5,7 @@ import math
 # Función sin parámetros
 def mostrar_menu():
     """Muestra el menú principal con las 8 opciones."""
-    print("\nMI ASISTENTE PERSONAL =====")
+    print("\nMI ASISTENTE PERSONAL")
     print("1. Gestión de compras")
     print("2. Gestión económica")
     print("3. Conversores")

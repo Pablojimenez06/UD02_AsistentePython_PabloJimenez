@@ -3,7 +3,7 @@ import funciones as f
 
 
 def menu_compras():
-    print("\n--- Gestión de compras ---")
+    print("\n Gestión de compras ")
     precio = f.leer_numero("Precio original (€): ", minimo=0)
     descuento = f.leer_numero("Descuento % (0 si no hay): ", minimo=0, maximo=100)
     iva = f.leer_numero("IVA % (21 es el general): ", minimo=0)
