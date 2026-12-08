@@ -16,7 +16,7 @@ def km_a_millas(km):
     return km * 0.621371
 
 def millas_a_km(millas):
-    """COnvierte de millas a kilómetros"""
+    """Convierte de millas a kilómetros"""
     return millas * 1.609
 
 
@@ -24,4 +24,4 @@ if __name__ == "__main__":
     print("100 °C =", celsius_a_fahrenheit(100), "°F")
     print("32 °F =", fahrenheit_a_celsius(32), "°C")
     print("10 km =", round(km_a_millas(10), 5), "millas")
-    print("5 millas = ", millas_a_km(5),  "kilómetros")
+    print("5 millas =", round(millas_a_km(5), 3), "kilómetros")
